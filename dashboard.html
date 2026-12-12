@@ -1358,6 +1358,12 @@ tbody td {
   color: var(--muted);
   letter-spacing: 0.03em;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  .logo-main::after, .live-dot, .pill.active {
+    animation: none;
+  }
+}
 </style>
 </head>
 <body>
