@@ -155,6 +155,13 @@ pip install scipy
 
 ## How to Run
 
+### Browser dashboard
+
+Open [dashboard.html](dashboard.html) from the repository root in a web browser
+to explore the interactive pricing dashboard. This page can be opened separately
+from the C++ and Python setup above. An internet connection is needed to load
+Chart.js and the confetti script from their CDN.
+
 ### Batch mode (generates 120 contracts)
 
 Run the binary from the `black-scholes/` root so relative paths resolve:
